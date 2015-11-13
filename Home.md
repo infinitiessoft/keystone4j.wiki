@@ -1,3 +1,5 @@
+![keystone4j logo by toad](https://github.com/infinitiessoft/keystone4j/blob/develop/images/logo/logo-keystone4j-2.png)
+
 # Keystone4j
 
 Keystone4J is a pure Java implementation of openstack keystone component, it is built base on [OpenStack Keystone](https://github.com/openstack/keystone).
